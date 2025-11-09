@@ -63,23 +63,24 @@ img {
 }
 
 .mudkip  {
+ grid-area: mudkip;
  justify-self: end;
 }
 
 .piplup {
-
+grid-area: mudkip;
 }
 
 .chimchar {
-
+grid-area: piplup;
 }
 
 .cyndaquil {
- 
+ grid-area: cyndaquil;
 }
 
 .torchic{
-  
+  grid-area: torchic;
 }
 
 .overlap-grid {
